@@ -17,6 +17,9 @@ Efficiency / robustness:
   * the same build on many CSCs becomes one commit (= one Telegram line)
   * a lock file prevents overlapping runs, the whole run is niced
   * --update adds new CSC/model pairs seen on SamFW to valid_combinations.json
+  * EOL: pairs without a build for EOL_MONTHS (or without firmware at all) live in
+    valid_combinations.eol.json and are only checked by the monthly --eol run,
+    which also re-sorts both lists. Their current.* files stay where they are.
 """
 import argparse
 import fcntl
@@ -39,6 +42,8 @@ from urllib3.util.retry import Retry
 
 ROOT = Path(__file__).resolve().parent
 COMBO_FILE = ROOT / "valid_combinations.json"
+EOL_FILE = ROOT / "valid_combinations.eol.json"
+EOL_MONTHS = 12  # no new build for this long -> EOL list
 CACHE_FILE = ROOT / ".latest_cache.json"
 LOCK_FILE = ROOT / ".latest.lock"
 LOG_FILE = Path.home() / "fw_python.log"
@@ -58,6 +63,8 @@ SAMFW_MODEL_RE = re.compile(r'_modelValue">\s*(SM-[A-Z0-9]+)\s*<')
 SAMFW_REGION_RE = re.compile(r'_regionCode">\s*([A-Z0-9]{3})\s*<')
 SAMFW_ANDROID_RE = re.compile(r"Android\s+(\d+)")
 
+LETTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+MONTHS = "ABCDEFGHIJKL"
 CURRENT_RE = re.compile(r"current\.[A-Z0-9]+\.SM-[A-Z0-9]+$")
 
 _logbuf: List[str] = []
@@ -107,6 +114,57 @@ def load_pairs(combos: dict) -> List[Tuple[str, str]]:
         if isinstance(models, dict):
             pairs += [(csc, m) for m, ok in models.items() if ok]
     return pairs
+
+
+def load_combos(path: Path, required: bool) -> dict:
+    d = load_json(path, None)
+    if not isinstance(d, dict) or not isinstance(d.get("CSC"), dict):
+        if required:
+            log(f"[-] Cannot read {path}")
+            sys.exit(1)
+        d = {"CSC": {}}
+    return d
+
+
+def has(combos: dict, csc: str, model: str) -> bool:
+    return bool(combos["CSC"].get(csc, {}).get(model))
+
+
+def move(src: dict, dst: dict, csc: str, model: str) -> None:
+    src["CSC"].get(csc, {}).pop(model, None)
+    if csc in src["CSC"] and not src["CSC"][csc]:
+        del src["CSC"][csc]
+    dst["CSC"].setdefault(csc, {})[model] = True
+
+
+def build_age(csc: str, model: str) -> Optional[int]:
+    """Months since the build in current.<csc>.<model>; None = no (parsable) firmware."""
+    try:
+        fw = (ROOT / f"current.{csc}.{model}").read_text().split("\n", 1)[0]
+    except OSError:
+        return None
+    tail = fw.split("/")[0][-5:]
+    if len(tail) != 5 or tail[2] not in LETTERS or tail[3] not in MONTHS:
+        return None
+    now = datetime.now()
+    dy = (LETTERS.index(tail[2]) - (now.year - 2001) % 26 + 13) % 26 - 13  # signed years from now
+    return now.year * 12 + now.month - 1 - ((now.year + dy) * 12 + MONTHS.index(tail[3]))
+
+
+def resort(combos: dict, eol: dict, skip: set) -> Tuple[int, int]:
+    """Stale active pairs -> EOL, pairs with a recent build -> active."""
+    to_eol = back = 0
+    for csc, model in load_pairs(combos):
+        age = build_age(csc, model)
+        if f"{csc}/{model}" not in skip and (age is None or age >= EOL_MONTHS):
+            move(combos, eol, csc, model)
+            to_eol += 1
+    for csc, model in load_pairs(eol):
+        age = build_age(csc, model)
+        if age is not None and age < EOL_MONTHS:
+            move(eol, combos, csc, model)
+            back += 1
+    return to_eol, back
 
 
 # ---------------------------------------------------------------- git
@@ -177,8 +235,9 @@ def samfw_page(offset: int) -> List[Tuple[str, str]]:
     return out
 
 
-def update_from_samfw(combos: dict) -> List[str]:
-    """Add CSC/model pairs from SamFW's newest uploads. Returns the added pairs."""
+def update_from_samfw(combos: dict, eol: dict) -> Tuple[List[str], int]:
+    """Add CSC/model pairs from SamFW's newest uploads (new firmware for an EOL pair
+    moves it back to the active list). Returns (added pairs, revived count)."""
     seen, rows = set(), 0
     for page in range(SAMFW_PAGES):
         try:
@@ -193,14 +252,19 @@ def update_from_samfw(combos: dict) -> List[str]:
         time.sleep(0.3)
     if not rows:
         log("[!] SamFW: no rows parsed - page layout changed?")
-        return []
-    added = []
+        return [], 0
+    added, revived = [], 0
     for csc, model in sorted(seen):
-        if not combos["CSC"].get(csc, {}).get(model):
+        if has(combos, csc, model):
+            continue
+        if has(eol, csc, model):
+            move(eol, combos, csc, model)
+            revived += 1
+        else:
             combos["CSC"].setdefault(csc, {})[model] = True
             added.append(f"{csc}/{model}")
-    log(f"[+] SamFW: {rows} rows, {len(added)} new pair(s)")
-    return added
+    log(f"[+] SamFW: {rows} rows, {len(added)} new pair(s), {revived} back from EOL")
+    return added, revived
 
 
 # ---------------------------------------------------------------- scanning
@@ -233,6 +297,7 @@ def fetch_pair(csc: str, model: str, entry: dict):
 def main() -> None:
     ap = argparse.ArgumentParser(description="Samsung FOTA release scanner")
     ap.add_argument("--update", action="store_true", help="add new CSC/model pairs from SamFW first")
+    ap.add_argument("--eol", action="store_true", help="scan the EOL list instead and re-sort both lists (monthly)")
     ap.add_argument("--only-model", help="only this model, e.g. S908B or SM-S908B")
     ap.add_argument("--only-csc", help="only this CSC, e.g. EUX")
     ap.add_argument("--no-push", action="store_true", help="commit but do not push")
@@ -262,22 +327,20 @@ def main() -> None:
         if n:
             log(f"[+] Reset {n} uncommitted file(s) from earlier runs")
 
-    combos = load_json(COMBO_FILE, None)
-    if not isinstance(combos, dict) or not isinstance(combos.get("CSC"), dict):
-        log(f"[-] Cannot read {COMBO_FILE}")
-        sys.exit(1)
+    combos = load_combos(COMBO_FILE, required=True)
+    eol = load_combos(EOL_FILE, required=False)
     cache = {} if args.force else load_json(CACHE_FILE, {})
 
-    added: List[str] = update_from_samfw(combos) if args.update else []
+    added, revived = update_from_samfw(combos, eol) if args.update else ([], 0)
 
-    pairs = load_pairs(combos)
+    pairs = load_pairs(eol if args.eol else combos)
     if args.only_csc:
         pairs = [p for p in pairs if p[0] == args.only_csc.upper()]
     if args.only_model:
         want = args.only_model.upper()
         want = want if want.startswith("SM-") else "SM-" + want
         pairs = [p for p in pairs if p[1] == want]
-    if not pairs:
+    if not pairs and not args.eol:
         log("[-] No CSC/model pairs to process")
         sys.exit(1)
 
@@ -323,12 +386,13 @@ def main() -> None:
     new_set = set(added)
     seed = [it for it in changes if f"{it[0]}/{it[1]}" in new_set]
     changes = [it for it in changes if f"{it[0]}/{it[1]}" not in new_set]
-    if added:
-        log(f"[+] Tracking {len(added)} new pair(s), {len(seed)} with firmware")
+    if added or revived:
+        log(f"[+] Tracking {len(added)} new pair(s), {len(seed)} with firmware, {revived} back from EOL")
         if not args.dry_run:
             save_json_atomic(COMBO_FILE, combos, indent=2)
-            msg = f"Tracking {len(added)} more CSC/model pair(s)\n\n" + "\n".join(added)
-            if commit([COMBO_FILE.name] + write(seed), msg):
+            save_json_atomic(EOL_FILE, eol, indent=2)
+            msg = f"Tracking {len(added)} more CSC/model pair(s), {revived} back from EOL\n\n" + "\n".join(added)
+            if commit([COMBO_FILE.name, EOL_FILE.name] + write(seed), msg):
                 commits += 1
                 for c, m, *_, validators in seed:
                     cache[f"{c}/{m}"] = validators
@@ -356,6 +420,20 @@ def main() -> None:
             commits += 1
             for c, _, _, _, _, validators in items:
                 cache[f"{c}/{m}"] = validators
+
+    # --- monthly: re-sort active/EOL by the age of the committed builds
+    if args.eol and not args.only_model and not args.only_csc:
+        skip = set(added) | ({f"{c}/{m}" for c, m, *_ in changes} if args.dry_run else set())
+        to_eol, back = resort(combos, eol, skip)
+        log(f"[+] EOL re-sort: {to_eol} pair(s) to EOL, {back} back to active "
+            f"({len(load_pairs(combos))} active, {len(load_pairs(eol))} EOL)")
+        if (to_eol or back) and not args.dry_run:
+            save_json_atomic(COMBO_FILE, combos, indent=2)
+            save_json_atomic(EOL_FILE, eol, indent=2)
+            # no ':' in the first line -> the bot does not post it
+            if commit([COMBO_FILE.name, EOL_FILE.name],
+                      f"EOL list - {to_eol} pair(s) moved there, {back} back to active"):
+                commits += 1
 
     if not args.dry_run:
         save_json_atomic(CACHE_FILE, cache)

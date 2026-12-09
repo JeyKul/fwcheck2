@@ -17,7 +17,7 @@ Efficiency / robustness:
   * the same build on many CSCs becomes one commit (= one Telegram line)
   * a lock file prevents overlapping runs, the whole run is niced
   * --update adds new CSC/model pairs seen on SamFW to valid_combinations.json
-  * EOL: pairs without a build for EOL_MONTHS (or without firmware at all) live in
+  * EOL: pairs without a build for EOL_MONTHS live in
     valid_combinations.eol.json and are only checked by the monthly --eol run,
     which also re-sorts both lists. Their current.* files stay where they are.
 """
@@ -152,11 +152,12 @@ def build_age(csc: str, model: str) -> Optional[int]:
 
 
 def resort(combos: dict, eol: dict, skip: set) -> Tuple[int, int]:
-    """Stale active pairs -> EOL, pairs with a recent build -> active."""
+    """Stale active pairs -> EOL, pairs with a recent build -> active. Pairs without
+    firmware stay where they are (an unreleased device's first release is news)."""
     to_eol = back = 0
     for csc, model in load_pairs(combos):
         age = build_age(csc, model)
-        if f"{csc}/{model}" not in skip and (age is None or age >= EOL_MONTHS):
+        if f"{csc}/{model}" not in skip and age is not None and age >= EOL_MONTHS:
             move(combos, eol, csc, model)
             to_eol += 1
     for csc, model in load_pairs(eol):

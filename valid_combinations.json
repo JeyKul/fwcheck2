@@ -1129,7 +1129,8 @@
       "SM-S942B": true,
       "SM-S947B": true,
       "SM-S948B": true,
-      "SM-X946B": true
+      "SM-X946B": true,
+      "SM-A185G": true
     },
     "DKR": {
       "SM-A065F": true,
@@ -1351,7 +1352,8 @@
       "SM-A085F": true,
       "SM-S942B": true,
       "SM-S948B": true,
-      "SM-X946B": true
+      "SM-X946B": true,
+      "SM-A185G": true
     },
     "ILP": {
       "SM-A065F": true,
@@ -4939,7 +4941,10 @@
       "SM-A236U1": true,
       "SM-G996U1": true,
       "SM-G991U1": true,
-      "SM-G998U1": true
+      "SM-G998U1": true,
+      "SM-A366U": true,
+      "SM-G736U": true,
+      "SM-X848U": true
     },
     "ATT": {
       "SM-S911U": true,

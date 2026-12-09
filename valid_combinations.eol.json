@@ -465,8 +465,7 @@
       "SM-A715F": true,
       "SM-G770F": true,
       "SM-N770F": true,
-      "SM-A515F": true,
-      "SM-A185G": true
+      "SM-A515F": true
     },
     "DKR": {
       "SM-N980F": true,
@@ -556,8 +555,7 @@
       "SM-A715F": true,
       "SM-G770F": true,
       "SM-N770F": true,
-      "SM-A515F": true,
-      "SM-A185G": true
+      "SM-A515F": true
     },
     "ILP": {
       "SM-N980F": true,
@@ -2232,10 +2230,8 @@
       "SM-S916U": true,
       "SM-S918U": true,
       "SM-S911U": true,
-      "SM-A366U": true,
       "SM-S711U": true,
       "SM-A135U": true,
-      "SM-G736U": true,
       "SM-S901U": true,
       "SM-S906U": true,
       "SM-S908U": true,
@@ -2305,8 +2301,7 @@
       "SM-G715U1": true,
       "SM-F700U1": true,
       "SM-A515U1": true,
-      "SM-A515U": true,
-      "SM-X848U": true
+      "SM-A515U": true
     },
     "ATT": {
       "SM-N981U1": true,

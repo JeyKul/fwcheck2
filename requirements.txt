@@ -1,5 +1,3 @@
-httpx
-h2
+requests
 flask
 python-telegram-bot
-asyncio

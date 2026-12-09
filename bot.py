@@ -80,6 +80,32 @@ def format_changes_list(commits):
     
     return changes
 
+import re
+
+GROUPED_RE = re.compile(r"^(SM-[A-Z0-9]+): ([A-Z0-9]+)(?: \((.*?)\))? on (\d+) CSCs")
+SINGLE_RE = re.compile(r"^([A-Z0-9]+)/(SM-[A-Z0-9]+): ([A-Z0-9]+)/[^ ]*(?: \((.*?)\))?")
+DEVICE_RE = re.compile(r"^NEW DEVICE (SM-[A-Z0-9]+) \(not released yet\): test firmware on (\d+) CSCs")
+
+
+def format_change_line(change, url):
+    """One compact MarkdownV2 line: bold model, firmware as link, Android, CSCs."""
+    e = escape_markdown
+    m = DEVICE_RE.match(change)
+    if m:
+        return f"🆕 *{e(m.group(1))}* [not released yet]({e(url)}) · test firmware on {m.group(2)} CSCs\n"
+    m = GROUPED_RE.match(change)
+    if m:
+        model, pda, android, n = m.groups()
+        where = f"{n} CSCs"
+    else:
+        m = SINGLE_RE.match(change)
+        if not m:
+            return f"• [{e(change)}]({e(url)})\n"
+        where, model, pda, android = m.groups()
+    extra = f" · {e(android)}" if android else ""
+    return f"• *{e(model)}* [{e(pda)}]({e(url)}){extra} · {e(where)}\n"
+
+
 def create_messages_from_changes(changes):
     """Create Telegram messages from list of changes."""
     if not changes:
@@ -93,14 +119,8 @@ def create_messages_from_changes(changes):
     footer = f"\n\n_Last checked at {escape_markdown(datetime.now().strftime('%H:%M:%S'))}_"
     
     for change, url in changes:
-        # Format each change: "• CSC/MODEL: VERSION (Android X) (URL)"
-        change_text = escape_markdown(change)
-        url_text = escape_markdown(url)
-        
-        # Telegram MarkdownV2 format: [text](url)
-        line = f"• [{change_text}]({url_text})\n"
-        line_length = len(f"• {change} ({url})\n")  # Approximate length
-        
+        line = format_change_line(change, url)
+        line_length = len(line)
         # Check if adding this line would exceed Telegram's limit
         if current_length + line_length + len(header) + len(footer) > 4000:
             # Create message from current chunk
@@ -286,7 +306,7 @@ async def here_handler(update: Update, context: ContextTypes.DEFAULT_TYPE):
     
     if chat_id not in subscribers:
         subscribers.add(chat_id)
-        save_subscribers(subs)
+        save_subscribers(subscribers)
         await update.message.reply_text(
             "✅ *Subscribed\\!*\n\nThis chat will now receive firmware updates\\.\n\n"
             "_To stop receiving updates, use /stop_",
@@ -307,7 +327,7 @@ async def stop_handler(update: Update, context: ContextTypes.DEFAULT_TYPE):
     
     if chat_id in subscribers:
         subscribers.remove(chat_id)
-        save_subscribers(subs)
+        save_subscribers(subscribers)
         await update.message.reply_text(
             "❌ *Unsubscribed*\n\nYou will no longer receive firmware updates\\.\n\n"
             "_To subscribe again, use /here_",

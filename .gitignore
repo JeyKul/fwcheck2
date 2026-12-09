@@ -1,0 +1,13 @@
+# secrets / runtime state - never commit
+startbot.sh
+subscribers.json
+.env
+.latest_cache.json
+.latest.lock
+.*.tmp
+valid_combinations_updated.json
+__pycache__/
+bin/
+lib/
+lib64/
+pyvenv.cfg

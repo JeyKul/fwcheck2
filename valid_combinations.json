@@ -5343,7 +5343,8 @@
       "SM-G736U": true,
       "SM-X848U": true,
       "SM-S937U": true,
-      "SM-S938U": true
+      "SM-S938U": true,
+      "SM-S931U": true
     },
     "ATT": {
       "SM-S911U": true,
@@ -9085,7 +9086,9 @@
       "SM-G991U1": true,
       "SM-F731U": true,
       "SM-F946U": true,
-      "SM-S937U": true
+      "SM-S937U": true,
+      "SM-S931U": true,
+      "SM-S938U": true
     },
     "LRA": {
       "SM-A146U1": true,
@@ -10751,11 +10754,13 @@
     },
     "SPT": {
       "SM-S938U": true,
-      "SM-S937U": true
+      "SM-S937U": true,
+      "SM-S931U": true
     },
     "XMT": {
       "SM-S937U": true,
-      "SM-S938U": true
+      "SM-S938U": true,
+      "SM-S931U": true
     }
   }
 }

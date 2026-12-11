@@ -3062,7 +3062,8 @@
       "SM-S948B": true,
       "SM-A576B": true,
       "SM-A376B": true,
-      "SM-A276B": true
+      "SM-A276B": true,
+      "SM-A176B": true
     },
     "ANC": {
       "SM-G998B": true,
@@ -3623,7 +3624,8 @@
       "SM-S948B": true,
       "SM-A576B": true,
       "SM-A376B": true,
-      "SM-A276B": true
+      "SM-A276B": true,
+      "SM-A176B": true
     },
     "COB": {
       "SM-A366E": true,
@@ -3677,7 +3679,8 @@
       "SM-S948B": true,
       "SM-A576B": true,
       "SM-A376B": true,
-      "SM-A276B": true
+      "SM-A276B": true,
+      "SM-A176B": true
     },
     "TMM": {
       "SM-A366E": true,
@@ -3830,7 +3833,8 @@
       "SM-S948B": true,
       "SM-A576B": true,
       "SM-A376B": true,
-      "SM-A276B": true
+      "SM-A276B": true,
+      "SM-A176B": true
     },
     "IUS": {
       "SM-A366E": true,
@@ -3882,7 +3886,8 @@
       "SM-S948B": true,
       "SM-A576B": true,
       "SM-A376B": true,
-      "SM-A276B": true
+      "SM-A276B": true,
+      "SM-A176B": true
     },
     "EON": {
       "SM-A366E": true,
@@ -4113,7 +4118,8 @@
       "SM-A376B": true,
       "SM-A276B": true,
       "SM-X940": true,
-      "SM-X840": true
+      "SM-X840": true,
+      "SM-A176B": true
     },
     "CHE": {
       "SM-A546E": true,
@@ -4307,7 +4313,8 @@
       "SM-S948B": true,
       "SM-A576B": true,
       "SM-A376B": true,
-      "SM-A276B": true
+      "SM-A276B": true,
+      "SM-A176B": true
     },
     "NBS": {
       "SM-A145M": true,
@@ -4645,7 +4652,8 @@
       "SM-S948B": true,
       "SM-A576B": true,
       "SM-A376B": true,
-      "SM-A276B": true
+      "SM-A276B": true,
+      "SM-A176B": true
     },
     "CGU": {
       "SM-S721B": true,
@@ -4706,7 +4714,8 @@
       "SM-S948B": true,
       "SM-A576B": true,
       "SM-A376B": true,
-      "SM-A276B": true
+      "SM-A276B": true,
+      "SM-A176B": true
     },
     "XSA": {
       "SM-G736B": true,
@@ -8400,7 +8409,8 @@
       "SM-S948B": true,
       "SM-A576B": true,
       "SM-A376B": true,
-      "SM-A276B": true
+      "SM-A276B": true,
+      "SM-A176B": true
     },
     "GTO": {
       "SM-A055M": true,

@@ -3448,7 +3448,8 @@
       "SM-S948B": true,
       "SM-A576B": true,
       "SM-A376B": true,
-      "SM-A276B": true
+      "SM-A276B": true,
+      "SM-A185G": true
     },
     "UFU": {
       "SM-G998B": true,
@@ -4572,7 +4573,8 @@
       "SM-S948B": true,
       "SM-A576B": true,
       "SM-A376B": true,
-      "SM-A276B": true
+      "SM-A276B": true,
+      "SM-A185G": true
     },
     "PCT": {
       "SM-A166U1": true,
@@ -10846,7 +10848,8 @@
       "SM-X236N": true,
       "SM-X306N": true,
       "SM-X400": true,
-      "SM-X946N": true
+      "SM-X946N": true,
+      "SM-X406N": true
     },
     "KTC": {
       "SM-A135N": true,

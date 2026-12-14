@@ -6352,7 +6352,8 @@
       "SM-E700F": true,
       "SM-X946B": true,
       "SM-F976B": true,
-      "SM-F971B": true
+      "SM-F971B": true,
+      "SM-A185G": true
     },
     "BMC": {
       "SM-X308U": true,
@@ -6579,7 +6580,8 @@
       "SM-E700F": true,
       "SM-X946B": true,
       "SM-F976B": true,
-      "SM-F971B": true
+      "SM-F971B": true,
+      "SM-A185G": true
     },
     "DBT": {
       "SM-G998B": true,

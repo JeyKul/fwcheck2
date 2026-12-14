@@ -3285,7 +3285,8 @@
       "SM-A576B": true,
       "SM-A376B": true,
       "SM-A276B": true,
-      "SM-A175F": true
+      "SM-A175F": true,
+      "SM-A185G": true
     },
     "PSP": {
       "SM-G998B": true,
@@ -8405,7 +8406,8 @@
       "SM-R875F": true,
       "SM-R865F": true,
       "SM-L325F": true,
-      "SM-L505F": true
+      "SM-L505F": true,
+      "SM-L335F": true
     },
     "TPA": {
       "SM-A055M": true,
@@ -9131,7 +9133,8 @@
       "SM-G996U1": true,
       "SM-G991U1": true,
       "SM-S376V": true,
-      "SM-S176V": true
+      "SM-S176V": true,
+      "SM-S266V": true
     },
     "AIO": {
       "SM-A146U1": true,
@@ -10603,7 +10606,8 @@
       "SM-A253Z": true,
       "SM-S938Z": true,
       "SM-S931Z": true,
-      "SM-L325F": true
+      "SM-L325F": true,
+      "SM-L335F": true
     },
     "MBC": {
       "SM-A245F": true,
@@ -10841,7 +10845,8 @@
       "SM-X616N": true,
       "SM-X236N": true,
       "SM-X306N": true,
-      "SM-X400": true
+      "SM-X400": true,
+      "SM-X946N": true
     },
     "KTC": {
       "SM-A135N": true,

@@ -5467,7 +5467,8 @@
       "SM-S936U": true,
       "SM-F721U": true,
       "SM-F936U": true,
-      "SM-X808U": true
+      "SM-X808U": true,
+      "SM-A146U": true
     },
     "ATT": {
       "SM-S911U": true,
@@ -5552,7 +5553,8 @@
       "SM-A176U": true,
       "SM-S942U": true,
       "SM-S948U": true,
-      "SM-S947U": true
+      "SM-S947U": true,
+      "SM-S741U": true
     },
     "UFN": {
       "SM-A166M": true,
@@ -9176,7 +9178,8 @@
       "SM-A146U": true,
       "SM-A176U": true,
       "SM-S942U": true,
-      "SM-S948U": true
+      "SM-S948U": true,
+      "SM-S741U": true
     },
     "ATC": {
       "SM-A146U1": true,
@@ -11012,6 +11015,9 @@
       "SM-S938U": true,
       "SM-S931U": true,
       "SM-S936U": true
+    },
+    "VPP": {
+      "SM-A146U": true
     }
   }
 }

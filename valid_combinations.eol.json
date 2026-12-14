@@ -2272,7 +2272,6 @@
       "SM-G996U": true,
       "SM-G991U": true,
       "SM-T227U": true,
-      "SM-A146U": true,
       "SM-A037U1": true,
       "SM-A037U": true,
       "SM-A526U1": true,
@@ -6159,8 +6158,7 @@
     "VPP": {
       "SM-A156U": true,
       "SM-A166U": true,
-      "SM-A135U": true,
-      "SM-A146U": true
+      "SM-A135U": true
     },
     "SJR": {
       "SM-N981W": true,

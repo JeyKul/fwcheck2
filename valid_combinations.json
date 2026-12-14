@@ -5126,7 +5126,8 @@
       "SM-M085F": true,
       "SM-E085F": true,
       "SM-A075F": true,
-      "SM-E075F": true
+      "SM-E075F": true,
+      "SM-S741B": true
     },
     "INS": {
       "SM-A066B": true,
@@ -5246,7 +5247,8 @@
       "SM-X940": true,
       "SM-X946B": true,
       "SM-X840": true,
-      "SM-X846B": true
+      "SM-X846B": true,
+      "SM-S741B": true
     },
     "XNZ": {
       "SM-X356B": true,
@@ -5412,7 +5414,8 @@
       "SM-A077F": true,
       "SM-E700F": true,
       "SM-X946B": true,
-      "SM-X846B": true
+      "SM-X846B": true,
+      "SM-S741B": true
     },
     "VZW": {
       "SM-A146U1": true,
@@ -8398,7 +8401,8 @@
       "SCG14": true,
       "SCG13": true,
       "SM-R875F": true,
-      "SM-R865F": true
+      "SM-R865F": true,
+      "SM-L325F": true
     },
     "TPA": {
       "SM-A055M": true,
@@ -10579,7 +10583,8 @@
       "SM-S948B": true,
       "SM-A576B": true,
       "SM-A276B": true,
-      "SM-A077F": true
+      "SM-A077F": true,
+      "SM-S741B": true
     },
     "AUT": {
       "SM-G996B": true,
@@ -10591,7 +10596,8 @@
     "SBM": {
       "SM-A253Z": true,
       "SM-S938Z": true,
-      "SM-S931Z": true
+      "SM-S931Z": true,
+      "SM-L325F": true
     },
     "MBC": {
       "SM-A245F": true,

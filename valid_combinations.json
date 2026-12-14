@@ -4942,7 +4942,8 @@
       "SM-X940": true,
       "SM-X946B": true,
       "SM-F976B": true,
-      "SM-F971B": true
+      "SM-F971B": true,
+      "SM-A185G": true
     },
     "BRI": {
       "SM-G736B": true,
@@ -6279,7 +6280,8 @@
       "SM-E700F": true,
       "SM-X946B": true,
       "SM-F976B": true,
-      "SM-F971B": true
+      "SM-F971B": true,
+      "SM-A185G": true
     },
     "STH": {
       "SM-A366B": true,

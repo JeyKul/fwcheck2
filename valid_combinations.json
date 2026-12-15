@@ -10955,7 +10955,9 @@
       "SM-X400": true,
       "SM-X946N": true,
       "SM-X406N": true,
-      "SM-X846N": true
+      "SM-X846N": true,
+      "SM-L300": true,
+      "SM-L310": true
     },
     "KTC": {
       "SM-A135N": true,

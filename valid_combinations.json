@@ -5561,7 +5561,8 @@
       "SM-S942U1": true,
       "SM-S947U1": true,
       "SM-S948U1": true,
-      "SM-A176U": true
+      "SM-A176U": true,
+      "SM-A156U": true
     },
     "ATT": {
       "SM-S911U": true,
@@ -11236,7 +11237,8 @@
     },
     "VPP": {
       "SM-A146U": true,
-      "SM-A176U": true
+      "SM-A176U": true,
+      "SM-A156U": true
     }
   }
 }

@@ -2260,7 +2260,6 @@
       "SM-G988U": true,
       "SM-G986U": true,
       "SM-X528U": true,
-      "SM-A156U": true,
       "SM-T577U": true,
       "SM-A236V": true,
       "SM-A136U1": true,
@@ -6156,7 +6155,6 @@
       "SM-T976B": true
     },
     "VPP": {
-      "SM-A156U": true,
       "SM-A166U": true,
       "SM-A135U": true
     },

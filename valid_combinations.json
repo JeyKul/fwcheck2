@@ -3915,7 +3915,8 @@
       "SM-S731B": true,
       "SM-A176B": true,
       "SM-A077M": true,
-      "SM-S741B": true
+      "SM-S741B": true,
+      "SM-A076M": true
     },
     "COL": {
       "SM-A366E": true,
@@ -4170,7 +4171,8 @@
       "SM-S731B": true,
       "SM-A176B": true,
       "SM-A077M": true,
-      "SM-S741B": true
+      "SM-S741B": true,
+      "SM-A076M": true
     },
     "MXO": {
       "SM-A366E": true,
@@ -4320,7 +4322,8 @@
       "SM-S731B": true,
       "SM-A176B": true,
       "SM-A077M": true,
-      "SM-S741B": true
+      "SM-S741B": true,
+      "SM-A076M": true
     },
     "CHT": {
       "SM-A546E": true,
@@ -4378,7 +4381,8 @@
       "SM-S731B": true,
       "SM-A176B": true,
       "SM-A077M": true,
-      "SM-S741B": true
+      "SM-S741B": true,
+      "SM-A076M": true
     },
     "CHX": {
       "SM-A546E": true,
@@ -4465,7 +4469,8 @@
       "SM-A576B": true,
       "SM-A376B": true,
       "SM-A276B": true,
-      "SM-A176B": true
+      "SM-A176B": true,
+      "SM-A075M": true
     },
     "NBS": {
       "SM-A145M": true,
@@ -4813,7 +4818,8 @@
       "SM-A576B": true,
       "SM-A376B": true,
       "SM-A276B": true,
-      "SM-A176B": true
+      "SM-A176B": true,
+      "SM-A075M": true
     },
     "CGU": {
       "SM-S721B": true,
@@ -6017,7 +6023,8 @@
       "SM-A576B": true,
       "SM-A376B": true,
       "SM-A276B": true,
-      "SM-A175F": true
+      "SM-A175F": true,
+      "SM-A075M": true
     },
     "PNT": {
       "SM-S711B": true,
@@ -6078,7 +6085,8 @@
       "SM-A576B": true,
       "SM-A376B": true,
       "SM-A276B": true,
-      "SM-A175F": true
+      "SM-A175F": true,
+      "SM-A075M": true
     },
     "PET": {
       "SM-S711B": true,
@@ -6137,7 +6145,8 @@
       "SM-A576B": true,
       "SM-A376B": true,
       "SM-A276B": true,
-      "SM-A175F": true
+      "SM-A175F": true,
+      "SM-A075M": true
     },
     "PEO": {
       "SM-S711B": true,
@@ -6218,7 +6227,8 @@
       "SM-A576B": true,
       "SM-A376B": true,
       "SM-A276B": true,
-      "SM-A175F": true
+      "SM-A175F": true,
+      "SM-A075M": true
     },
     "CDR": {
       "SM-G996B": true,

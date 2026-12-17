@@ -796,7 +796,8 @@
       "SM-X406B": true,
       "SM-L710": true,
       "SM-X236B": true,
-      "SM-X400": true
+      "SM-X400": true,
+      "SM-X308B": true
     },
     "PKD": {
       "SM-A065F": true,
@@ -10687,7 +10688,8 @@
       "SM-F776B": true,
       "SM-X406B": true,
       "SM-X236B": true,
-      "SM-X400": true
+      "SM-X400": true,
+      "SM-X230": true
     },
     "EUY": {
       "SM-A366B": true,

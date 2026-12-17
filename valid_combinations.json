@@ -4658,7 +4658,8 @@
       "SM-A075M": true,
       "SM-F971B": true,
       "SM-F976B": true,
-      "SM-F776B": true
+      "SM-F776B": true,
+      "SM-S741B": true
     },
     "NBS": {
       "SM-A145M": true,
@@ -4847,7 +4848,8 @@
       "SM-A175F": true,
       "SM-A075M": true,
       "SM-A176B": true,
-      "SM-A085M": true
+      "SM-A085M": true,
+      "SM-S741B": true
     },
     "PCT": {
       "SM-A166U1": true,
@@ -8797,7 +8799,8 @@
       "SM-F971B": true,
       "SM-F976B": true,
       "SM-F776B": true,
-      "SM-A076M": true
+      "SM-A076M": true,
+      "SM-S741B": true
     },
     "ZTM": {
       "SM-A366E": true,

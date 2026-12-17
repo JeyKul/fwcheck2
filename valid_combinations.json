@@ -3662,7 +3662,8 @@
       "SM-A085M": true,
       "SM-F971B": true,
       "SM-F976B": true,
-      "SM-F776B": true
+      "SM-F776B": true,
+      "SM-S731B": true
     },
     "UFU": {
       "SM-G998B": true,
@@ -11495,7 +11496,8 @@
       "SM-X930": true,
       "SM-X936N": true,
       "SM-A376N": true,
-      "SM-A366N": true
+      "SM-A366N": true,
+      "SM-X356N": true
     },
     "KTC": {
       "SM-A135N": true,

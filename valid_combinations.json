@@ -2526,7 +2526,8 @@
       "SM-A576U1": true,
       "SM-S731U": true,
       "SM-A566U1": true,
-      "SM-S741U1": true
+      "SM-S741U1": true,
+      "SM-A376U": true
     },
     "TMK": {
       "SM-S911U": true,
@@ -2630,7 +2631,8 @@
       "SM-A576U1": true,
       "SM-F766U": true,
       "SM-A566U1": true,
-      "SM-S741U1": true
+      "SM-S741U1": true,
+      "SM-A376U": true
     },
     "XTC": {
       "SM-S711B": true,

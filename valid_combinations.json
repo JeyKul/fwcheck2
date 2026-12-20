@@ -303,7 +303,8 @@
       "SM-X406B": true,
       "SM-X236B": true,
       "SM-L315F": true,
-      "SM-L705F": true
+      "SM-L705F": true,
+      "SM-L305F": true
     },
     "XFA": {
       "SM-A065F": true,
@@ -518,7 +519,8 @@
       "SM-X406B": true,
       "SM-X400": true,
       "SM-L315F": true,
-      "SM-L705F": true
+      "SM-L705F": true,
+      "SM-L305F": true
     },
     "ECT": {
       "SM-A065F": true,
@@ -2104,7 +2106,8 @@
       "SM-X406B": true,
       "SM-X400": true,
       "SM-L315F": true,
-      "SM-L705F": true
+      "SM-L705F": true,
+      "SM-L305F": true
     },
     "FWD": {
       "SM-A065F": true,
@@ -2747,7 +2750,8 @@
       "SM-L350": true,
       "SM-X406B": true,
       "SM-L315F": true,
-      "SM-L705F": true
+      "SM-L705F": true,
+      "SM-L305F": true
     },
     "MYM": {
       "SM-S711B": true,
@@ -2897,7 +2901,8 @@
       "SM-X406B": true,
       "SM-X236B": true,
       "SM-L315F": true,
-      "SM-L705F": true
+      "SM-L705F": true,
+      "SM-L305F": true
     },
     "GLB": {
       "SM-S711B": true,
@@ -3299,7 +3304,8 @@
       "SM-F776B": true,
       "SM-X406B": true,
       "SM-L315F": true,
-      "SM-L705F": true
+      "SM-L705F": true,
+      "SM-L305F": true
     },
     "CPA": {
       "SM-G998B": true,
@@ -5254,7 +5260,8 @@
       "SM-X406B": true,
       "SM-X236B": true,
       "SM-L315F": true,
-      "SM-L705F": true
+      "SM-L705F": true,
+      "SM-L305F": true
     },
     "XSP": {
       "SM-G736B": true,
@@ -5368,7 +5375,8 @@
       "SM-X400": true,
       "SM-X236B": true,
       "SM-L315F": true,
-      "SM-L705F": true
+      "SM-L705F": true,
+      "SM-L305F": true
     },
     "BRI": {
       "SM-G736B": true,
@@ -5455,7 +5463,8 @@
       "SM-L340": true,
       "SM-L350": true,
       "SM-L315F": true,
-      "SM-L705F": true
+      "SM-L705F": true,
+      "SM-L305F": true
     },
     "NPB": {
       "SM-M145F": true,
@@ -5749,7 +5758,8 @@
       "SM-L350": true,
       "SM-X406B": true,
       "SM-L315F": true,
-      "SM-L705F": true
+      "SM-L705F": true,
+      "SM-L305F": true
     },
     "SLK": {
       "SM-M145F": true,
@@ -7805,7 +7815,8 @@
       "SM-L340": true,
       "SM-L350": true,
       "SM-L315F": true,
-      "SM-L705F": true
+      "SM-L705F": true,
+      "SM-L305F": true
     },
     "USC": {
       "SM-A146U": true,
@@ -11162,7 +11173,8 @@
       "SM-L340": true,
       "SM-L350": true,
       "SM-L315F": true,
-      "SM-L705F": true
+      "SM-L705F": true,
+      "SM-L305F": true
     },
     "XJP": {
       "SM-X210": true,

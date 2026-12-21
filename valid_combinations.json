@@ -11570,7 +11570,8 @@
       "SM-X736B": true,
       "SM-X936B": true,
       "SM-S731B": true,
-      "SM-X620": true
+      "SM-X620": true,
+      "SM-F731B": true
     },
     "EUY": {
       "SM-A366B": true,
@@ -12010,7 +12011,8 @@
       "SM-F7760": true,
       "SM-F7610": true,
       "SM-F9760": true,
-      "SM-L5050": true
+      "SM-L5050": true,
+      "SM-L500": true
     },
     "RKT": {
       "SM-F721C": true,

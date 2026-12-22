@@ -4787,7 +4787,8 @@
       "SM-F766B": true,
       "SM-F966B": true,
       "SM-L300": true,
-      "SM-L310": true
+      "SM-L310": true,
+      "SM-X135G": true
     },
     "MXO": {
       "SM-A366E": true,
@@ -5236,7 +5237,8 @@
       "SM-F971U1": true,
       "SM-F976U1": true,
       "SM-A176U1": true,
-      "SM-S741U1": true
+      "SM-S741U1": true,
+      "SM-F766U1": true
     },
     "COM": {
       "SM-A155M": true,
@@ -5424,7 +5426,8 @@
       "SM-F766B": true,
       "SM-F966B": true,
       "SM-L300": true,
-      "SM-L310": true
+      "SM-L310": true,
+      "SM-X135G": true
     },
     "DOR": {
       "SM-S721B": true,
@@ -12954,7 +12957,8 @@
       "SM-X210": true,
       "SM-X940": true,
       "SM-X840": true,
-      "SM-X400": true
+      "SM-X400": true,
+      "SM-X230": true
     },
     "ASR": {
       "SM-S721U": true,

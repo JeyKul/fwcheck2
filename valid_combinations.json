@@ -7104,7 +7104,8 @@
       "SM-F766B": true,
       "SM-F966B": true,
       "SM-L300": true,
-      "SM-L310": true
+      "SM-L310": true,
+      "SM-X135G": true
     },
     "CDR": {
       "SM-G996B": true,
@@ -9997,7 +9998,8 @@
       "SM-A076M": true,
       "SM-S731B": true,
       "SM-L300": true,
-      "SM-L310": true
+      "SM-L310": true,
+      "SM-X135G": true
     },
     "GTO": {
       "SM-A055M": true,

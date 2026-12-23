@@ -5900,7 +5900,8 @@
       "SM-F9760": true,
       "SM-S731B": true,
       "SM-L300": true,
-      "SM-L310": true
+      "SM-L310": true,
+      "SM-X236B": true
     },
     "NPB": {
       "SM-M145F": true,
@@ -12263,7 +12264,8 @@
       "SM-S9480": true,
       "SM-F9760": true,
       "SM-L300": true,
-      "SM-L310": true
+      "SM-L310": true,
+      "SM-X230": true
     },
     "XJP": {
       "SM-X210": true,

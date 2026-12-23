@@ -12417,7 +12417,11 @@
       "SM-L300": true,
       "SM-L3150": true,
       "SM-L7050": true,
-      "SM-R940": true
+      "SM-R940": true,
+      "SM-L310": true,
+      "SM-R930": true,
+      "SM-R950": true,
+      "SM-R960": true
     },
     "RKT": {
       "SM-F721C": true,
@@ -12847,7 +12851,8 @@
       "SM-R940": true,
       "SM-R930": true,
       "SM-R950": true,
-      "SM-R960": true
+      "SM-R960": true,
+      "SM-A175N": true
     },
     "KTC": {
       "SM-A135N": true,
@@ -12909,7 +12914,8 @@
       "SM-A276K": true,
       "SM-L305N": true,
       "SM-L315N": true,
-      "SM-L705N": true
+      "SM-L705N": true,
+      "SM-M366K": true
     },
     "LUC": {
       "SM-A135N": true,

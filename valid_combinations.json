@@ -5908,7 +5908,8 @@
       "SM-X230": true,
       "SM-X400": true,
       "SM-F9660": true,
-      "SM-X406B": true
+      "SM-X406B": true,
+      "SM-F968B": true
     },
     "NPB": {
       "SM-M145F": true,
@@ -6410,7 +6411,8 @@
       "SM-G990U2": true,
       "SM-S711U": true,
       "SM-S721U": true,
-      "SM-X358U": true
+      "SM-X358U": true,
+      "SM-A546V": true
     },
     "ATT": {
       "SM-S911U": true,

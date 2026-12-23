@@ -2707,7 +2707,8 @@
       "SM-S731W": true,
       "SM-L300": true,
       "SM-L310": true,
-      "SM-X620": true
+      "SM-X620": true,
+      "SM-X520": true
     },
     "TMB": {
       "SM-S916U": true,
@@ -11281,7 +11282,9 @@
       "SM-A276U1": true,
       "SM-A266U1": true,
       "SM-X350": true,
-      "SM-G766U1": true
+      "SM-G766U1": true,
+      "SM-X520": true,
+      "SM-X620": true
     },
     "SOL": {
       "SM-A146W": true,

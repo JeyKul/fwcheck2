@@ -2343,7 +2343,8 @@
       "SM-X350": true,
       "SM-X736B": true,
       "SM-X520": true,
-      "SM-X730": true
+      "SM-X730": true,
+      "SM-X620": true
     },
     "FWD": {
       "SM-A065F": true,
@@ -5923,7 +5924,8 @@
       "SM-F7660": true,
       "SM-X620": true,
       "SM-X626B": true,
-      "SM-X936B": true
+      "SM-X936B": true,
+      "SM-X520": true
     },
     "NPB": {
       "SM-M145F": true,

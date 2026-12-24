@@ -5927,7 +5927,8 @@
       "SM-X936B": true,
       "SM-X520": true,
       "SM-X730": true,
-      "SM-X930": true
+      "SM-X930": true,
+      "SM-X736B": true
     },
     "NPB": {
       "SM-M145F": true,
@@ -12315,7 +12316,8 @@
       "SM-X936B": true,
       "SM-X520": true,
       "SM-X730": true,
-      "SM-X930": true
+      "SM-X930": true,
+      "SM-X736B": true
     },
     "XJP": {
       "SM-X210": true,

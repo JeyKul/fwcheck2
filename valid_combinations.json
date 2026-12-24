@@ -8281,7 +8281,8 @@
       "SM-L310": true,
       "SM-A376E": true,
       "SM-X936B": true,
-      "SM-X356B": true
+      "SM-X356B": true,
+      "SM-X736B": true
     },
     "TCL": {
       "SM-G998B": true,
@@ -8372,7 +8373,8 @@
       "SM-A376E": true,
       "SM-X930": true,
       "SM-X936B": true,
-      "SM-X620": true
+      "SM-X620": true,
+      "SM-X736B": true
     },
     "SIO": {
       "SM-G998B": true,
@@ -9391,7 +9393,8 @@
       "SM-A376E": true,
       "SM-X936B": true,
       "SM-X356B": true,
-      "SM-X520": true
+      "SM-X520": true,
+      "SM-X736B": true
     },
     "COS": {
       "SM-G998B": true,

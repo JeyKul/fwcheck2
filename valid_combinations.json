@@ -923,7 +923,8 @@
       "SM-X930": true,
       "SM-X350": true,
       "SM-X520": true,
-      "SM-X730": true
+      "SM-X730": true,
+      "SM-X620": true
     },
     "PKD": {
       "SM-A065F": true,
@@ -12332,7 +12333,8 @@
       "SM-X230": true,
       "SM-X350": true,
       "SM-X520": true,
-      "SM-X620": true
+      "SM-X620": true,
+      "SM-X730": true
     },
     "CHN": {
       "SM-X210": true,

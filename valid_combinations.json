@@ -8374,7 +8374,8 @@
       "SM-X930": true,
       "SM-X936B": true,
       "SM-X620": true,
-      "SM-X736B": true
+      "SM-X736B": true,
+      "SM-X730": true
     },
     "SIO": {
       "SM-G998B": true,
@@ -9348,7 +9349,8 @@
       "SM-X936B": true,
       "SM-X520": true,
       "SM-X620": true,
-      "SM-X736B": true
+      "SM-X736B": true,
+      "SM-X730": true
     },
     "CAC": {
       "SM-A366E": true,
@@ -12193,7 +12195,8 @@
       "SM-A376E": true,
       "SM-X930": true,
       "SM-X936B": true,
-      "SM-X736B": true
+      "SM-X736B": true,
+      "SM-X730": true
     },
     "APP": {
       "SM-A166U": true,

@@ -4925,7 +4925,8 @@
       "SM-S731B": true,
       "SM-L300": true,
       "SM-L310": true,
-      "SM-F761B": true
+      "SM-F761B": true,
+      "SM-X356B": true
     },
     "CHE": {
       "SM-A546E": true,
@@ -5271,7 +5272,10 @@
       "SM-A176U1": true,
       "SM-S741U1": true,
       "SM-F766U1": true,
-      "SM-F966U1": true
+      "SM-F966U1": true,
+      "SM-S942U1": true,
+      "SM-S947U1": true,
+      "SM-S948U1": true
     },
     "COM": {
       "SM-A155M": true,
@@ -6780,7 +6784,8 @@
       "SM-S741B": true,
       "SM-L300": true,
       "SM-L310": true,
-      "SM-S731B": true
+      "SM-S731B": true,
+      "SM-X356B": true
     },
     "PSN": {
       "SM-A166M": true,

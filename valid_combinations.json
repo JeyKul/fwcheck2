@@ -3921,7 +3921,8 @@
       "SM-A085M": true,
       "SM-A075M": true,
       "SM-S741B": true,
-      "SM-F966B": true
+      "SM-F966B": true,
+      "SM-S731B": true
     },
     "PSP": {
       "SM-G998B": true,
@@ -4028,7 +4029,8 @@
       "SM-A276B": true,
       "SM-A175F": true,
       "SM-A075M": true,
-      "SM-A085M": true
+      "SM-A085M": true,
+      "SM-S731B": true
     },
     "PGU": {
       "SM-G998B": true,
@@ -4155,7 +4157,8 @@
       "SM-A376B": true,
       "SM-A276B": true,
       "SM-A175F": true,
-      "SM-A075M": true
+      "SM-A075M": true,
+      "SM-S731B": true
     },
     "TGP": {
       "SM-G998B": true,
@@ -4261,7 +4264,8 @@
       "SM-A376B": true,
       "SM-A175F": true,
       "SM-A075M": true,
-      "SM-F966B": true
+      "SM-F966B": true,
+      "SM-S731B": true
     },
     "BAT": {
       "SM-G998B": true,
@@ -4368,7 +4372,8 @@
       "SM-F766B": true,
       "SM-F966B": true,
       "SM-L300": true,
-      "SM-L310": true
+      "SM-L310": true,
+      "SM-S731B": true
     },
     "COB": {
       "SM-A366E": true,
@@ -4424,7 +4429,8 @@
       "SM-A376B": true,
       "SM-A276B": true,
       "SM-A176B": true,
-      "SM-A075M": true
+      "SM-A075M": true,
+      "SM-S731B": true
     },
     "TMM": {
       "SM-A366E": true,
@@ -4587,7 +4593,8 @@
       "SM-A176B": true,
       "SM-A185G": true,
       "SM-A075M": true,
-      "SM-S741B": true
+      "SM-S741B": true,
+      "SM-S731B": true
     },
     "IUS": {
       "SM-A366E": true,
@@ -4709,7 +4716,8 @@
       "SM-F976B": true,
       "SM-F776B": true,
       "SM-A075M": true,
-      "SM-F966B": true
+      "SM-F966B": true,
+      "SM-S731B": true
     },
     "CHO": {
       "SM-A546E": true,
@@ -5329,7 +5337,8 @@
       "SM-S741B": true,
       "SM-F766B": true,
       "SM-F761B": true,
-      "SM-F966B": true
+      "SM-F966B": true,
+      "SM-S731B": true
     },
     "PCT": {
       "SM-A166U1": true,
@@ -5455,7 +5464,8 @@
       "SM-F966B": true,
       "SM-L300": true,
       "SM-L310": true,
-      "SM-X135G": true
+      "SM-X135G": true,
+      "SM-S731B": true
     },
     "DOR": {
       "SM-S721B": true,
@@ -6619,7 +6629,8 @@
       "SM-A075M": true,
       "SM-A176B": true,
       "SM-F766B": true,
-      "SM-S741B": true
+      "SM-S741B": true,
+      "SM-S731B": true
     },
     "CTI": {
       "SM-A166M": true,
@@ -6682,7 +6693,8 @@
       "SM-A075M": true,
       "SM-A176B": true,
       "SM-F766B": true,
-      "SM-S741B": true
+      "SM-S741B": true,
+      "SM-S731B": true
     },
     "ARO": {
       "SM-A166M": true,
@@ -6767,7 +6779,8 @@
       "SM-F766B": true,
       "SM-S741B": true,
       "SM-L300": true,
-      "SM-L310": true
+      "SM-L310": true,
+      "SM-S731B": true
     },
     "PSN": {
       "SM-A166M": true,
@@ -6828,7 +6841,8 @@
       "SM-A075M": true,
       "SM-A176B": true,
       "SM-F766B": true,
-      "SM-S741B": true
+      "SM-S741B": true,
+      "SM-S731B": true
     },
     "CTP": {
       "SM-A366E": true,
@@ -7228,7 +7242,8 @@
       "SM-A075M": true,
       "SM-F766B": true,
       "SM-F966B": true,
-      "SM-S741B": true
+      "SM-S741B": true,
+      "SM-S731B": true
     },
     "VFJ": {
       "SM-A065F": true,
@@ -9637,7 +9652,8 @@
       "SM-S741B": true,
       "SM-F766B": true,
       "SM-A176B": true,
-      "SM-F966B": true
+      "SM-F966B": true,
+      "SM-S731B": true
     },
     "ZTO": {
       "SM-A366E": true,
@@ -9759,7 +9775,8 @@
       "SM-A176B": true,
       "SM-L300": true,
       "SM-L310": true,
-      "SM-F966B": true
+      "SM-F966B": true,
+      "SM-S731B": true
     },
     "ZTA": {
       "SM-A366E": true,
@@ -9826,7 +9843,8 @@
       "SM-S741B": true,
       "SM-F766B": true,
       "SM-A176B": true,
-      "SM-F966B": true
+      "SM-F966B": true,
+      "SM-S731B": true
     },
     "ZTM": {
       "SM-A366E": true,
@@ -9897,7 +9915,8 @@
       "SM-S741B": true,
       "SM-F766B": true,
       "SM-A176B": true,
-      "SM-F966B": true
+      "SM-F966B": true,
+      "SM-S731B": true
     },
     "KDI": {
       "SCG24": true,

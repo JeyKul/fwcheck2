@@ -6142,7 +6142,9 @@
       "SM-L300": true,
       "SM-L310": true,
       "SM-A376E": true,
-      "SM-X400": true
+      "SM-X400": true,
+      "SM-S921E": true,
+      "SM-X406B": true
     },
     "XNZ": {
       "SM-X356B": true,

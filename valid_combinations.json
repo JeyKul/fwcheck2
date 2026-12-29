@@ -3934,7 +3934,8 @@
       "SM-R950": true,
       "SM-R960": true,
       "SM-R940": true,
-      "SM-R930": true
+      "SM-R930": true,
+      "SM-X626B": true
     },
     "ECO": {
       "SM-G998B": true,
@@ -5021,7 +5022,11 @@
       "SM-R960": true,
       "SM-R940": true,
       "SM-R930": true,
-      "SM-X730": true
+      "SM-X730": true,
+      "SM-X620": true,
+      "SM-X626B": true,
+      "SM-X736B": true,
+      "SM-X930": true
     },
     "CHE": {
       "SM-A546E": true,
@@ -5574,7 +5579,8 @@
       "SM-R950": true,
       "SM-R960": true,
       "SM-R940": true,
-      "SM-R930": true
+      "SM-R930": true,
+      "SM-X626B": true
     },
     "DOR": {
       "SM-S721B": true,
@@ -7343,7 +7349,8 @@
       "SM-R960": true,
       "SM-R940": true,
       "SM-R930": true,
-      "SM-S731B": true
+      "SM-S731B": true,
+      "SM-X626B": true
     },
     "CDR": {
       "SM-G996B": true,
@@ -10039,7 +10046,12 @@
       "SM-R940": true,
       "SM-R930": true,
       "SM-X236B": true,
-      "SM-X730": true
+      "SM-X730": true,
+      "SM-X520": true,
+      "SM-X620": true,
+      "SM-X626B": true,
+      "SM-X736B": true,
+      "SM-X930": true
     },
     "ZTA": {
       "SM-A366E": true,
@@ -10289,7 +10301,8 @@
       "SM-R950": true,
       "SM-R960": true,
       "SM-R940": true,
-      "SM-R930": true
+      "SM-R930": true,
+      "SM-X626B": true
     },
     "BVO": {
       "SM-A055M": true,
@@ -10375,7 +10388,8 @@
       "SM-R950": true,
       "SM-R960": true,
       "SM-R940": true,
-      "SM-R930": true
+      "SM-R930": true,
+      "SM-X736B": true
     },
     "GTO": {
       "SM-A055M": true,
@@ -10477,7 +10491,9 @@
       "SM-F766B": true,
       "SM-F966B": true,
       "SM-S731B": true,
-      "SM-X236B": true
+      "SM-X236B": true,
+      "SM-X626B": true,
+      "SM-X736B": true
     },
     "TFV": {
       "SM-S146VL": true,
@@ -13432,7 +13448,8 @@
       "SM-X840": true,
       "SM-X400": true,
       "SM-X230": true,
-      "SM-X730": true
+      "SM-X730": true,
+      "SM-X930": true
     },
     "ASR": {
       "SM-S721U": true,

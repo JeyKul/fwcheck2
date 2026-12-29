@@ -6282,7 +6282,8 @@
       "SM-X620": true,
       "SM-X520": true,
       "SM-M366B": true,
-      "SM-X626B": true
+      "SM-X626B": true,
+      "SM-E366B": true
     },
     "XNZ": {
       "SM-X356B": true,
@@ -6591,7 +6592,8 @@
       "SM-X358U": true,
       "SM-A546V": true,
       "SM-G766U1": true,
-      "SM-X828U": true
+      "SM-X828U": true,
+      "SM-X528U": true
     },
     "ATT": {
       "SM-S911U": true,

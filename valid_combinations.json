@@ -4905,7 +4905,8 @@
       "SM-R950": true,
       "SM-R960": true,
       "SM-R940": true,
-      "SM-R930": true
+      "SM-R930": true,
+      "SM-A175F": true
     },
     "MXO": {
       "SM-A366E": true,
@@ -5019,7 +5020,8 @@
       "SM-R950": true,
       "SM-R960": true,
       "SM-R940": true,
-      "SM-R930": true
+      "SM-R930": true,
+      "SM-X730": true
     },
     "CHE": {
       "SM-A546E": true,
@@ -5234,7 +5236,8 @@
       "SM-S741B": true,
       "SM-F766B": true,
       "SM-F966B": true,
-      "SM-F761B": true
+      "SM-F761B": true,
+      "SM-S731B": true
     },
     "NBS": {
       "SM-A145M": true,
@@ -5306,7 +5309,8 @@
       "SM-A276B": true,
       "SM-F766B": true,
       "SM-F966B": true,
-      "SM-F761B": true
+      "SM-F761B": true,
+      "SM-S731B": true
     },
     "BAA": {
       "SM-G996B": true,
@@ -5628,7 +5632,8 @@
       "SM-F776B": true,
       "SM-F766B": true,
       "SM-F966B": true,
-      "SM-F761B": true
+      "SM-F761B": true,
+      "SM-S731B": true
     },
     "CGU": {
       "SM-S721B": true,
@@ -5700,7 +5705,8 @@
       "SM-S741B": true,
       "SM-F766B": true,
       "SM-F966B": true,
-      "SM-F761B": true
+      "SM-F761B": true,
+      "SM-S731B": true
     },
     "XSA": {
       "SM-G736B": true,
@@ -7107,7 +7113,8 @@
       "SM-A175F": true,
       "SM-A075M": true,
       "SM-A085M": true,
-      "SM-S741B": true
+      "SM-S741B": true,
+      "SM-S731B": true
     },
     "PNT": {
       "SM-S711B": true,
@@ -7171,7 +7178,8 @@
       "SM-A175F": true,
       "SM-A075M": true,
       "SM-A085M": true,
-      "SM-S741B": true
+      "SM-S741B": true,
+      "SM-S731B": true
     },
     "PET": {
       "SM-S711B": true,
@@ -7333,7 +7341,8 @@
       "SM-R950": true,
       "SM-R960": true,
       "SM-R940": true,
-      "SM-R930": true
+      "SM-R930": true,
+      "SM-S731B": true
     },
     "CDR": {
       "SM-G996B": true,
@@ -10028,7 +10037,8 @@
       "SM-R960": true,
       "SM-R940": true,
       "SM-R930": true,
-      "SM-X236B": true
+      "SM-X236B": true,
+      "SM-X730": true
     },
     "ZTA": {
       "SM-A366E": true,
@@ -13420,7 +13430,8 @@
       "SM-X940": true,
       "SM-X840": true,
       "SM-X400": true,
-      "SM-X230": true
+      "SM-X230": true,
+      "SM-X730": true
     },
     "ASR": {
       "SM-S721U": true,

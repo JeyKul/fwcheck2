@@ -10027,7 +10027,8 @@
       "SM-R950": true,
       "SM-R960": true,
       "SM-R940": true,
-      "SM-R930": true
+      "SM-R930": true,
+      "SM-X236B": true
     },
     "ZTA": {
       "SM-A366E": true,
@@ -10464,7 +10465,8 @@
       "SM-F761B": true,
       "SM-F766B": true,
       "SM-F966B": true,
-      "SM-S731B": true
+      "SM-S731B": true,
+      "SM-X236B": true
     },
     "TFV": {
       "SM-S146VL": true,

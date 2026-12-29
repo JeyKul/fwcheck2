@@ -5026,7 +5026,8 @@
       "SM-X620": true,
       "SM-X626B": true,
       "SM-X736B": true,
-      "SM-X930": true
+      "SM-X930": true,
+      "SM-X520": true
     },
     "CHE": {
       "SM-A546E": true,
@@ -5495,7 +5496,8 @@
       "SM-F976U1": true,
       "SM-A075M": true,
       "SM-A176U1": true,
-      "SM-F766U1": true
+      "SM-F766U1": true,
+      "SM-S731U1": true
     },
     "UYO": {
       "SM-A166M": true,

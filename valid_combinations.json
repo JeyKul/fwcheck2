@@ -12443,7 +12443,10 @@
       "SM-X940": true,
       "SM-X840": true,
       "SM-X930": true,
-      "SM-X730": true
+      "SM-X730": true,
+      "SM-X400": true,
+      "SM-X520": true,
+      "SM-X620": true
     },
     "CHC": {
       "SM-X216C": true,
@@ -12534,7 +12537,9 @@
       "SM-R9450": true,
       "SM-R9650": true,
       "SM-X936C": true,
-      "SM-X736C": true
+      "SM-X736C": true,
+      "SM-X526C": true,
+      "SM-X626C": true
     },
     "RKT": {
       "SM-F721C": true,

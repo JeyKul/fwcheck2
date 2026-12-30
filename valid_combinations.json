@@ -6085,7 +6085,8 @@
       "SM-R950": true,
       "SM-R960": true,
       "SM-R940": true,
-      "SM-R930": true
+      "SM-R930": true,
+      "SM-A1760": true
     },
     "NPB": {
       "SM-M145F": true,
@@ -12685,7 +12686,8 @@
       "SM-R950": true,
       "SM-R960": true,
       "SM-R940": true,
-      "SM-R930": true
+      "SM-R930": true,
+      "SM-A1760": true
     },
     "XJP": {
       "SM-X210": true,
